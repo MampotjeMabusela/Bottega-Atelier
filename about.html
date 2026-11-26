@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="About Bottega Atelier Essentials — curated luxury clothing, footwear, and rare pieces for modern icons in South Africa.">
+  <meta name="theme-color" content="#121315">
+  <meta property="og:title" content="About | Bottega Atelier Essentials">
+  <meta property="og:description" content="Our story, vision, and promise — luxury staples built for modern icons.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/bottega-logo-new.png">
+  <title>About | Bottega Atelier Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="apple-touch-icon" href="assets/bottega-logo-new.png">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #f6f2ea;
+      --surface: #fffdf8;
+      --surface-alt: #f2ece2;
+      --text: #171411;
+      --muted: #6f6659;
+      --line: #d6ccbc;
+      --accent: #131110;
+      --accent-soft: #ece6dc;
+      --gold: #9e825b;
+      --gold-soft: rgba(158, 130, 91, 0.16);
+      --shadow: 0 22px 50px rgba(19, 16, 12, 0.08);
+      --radius: 22px;
+      --max: 1120px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(255, 255, 255, 0.72), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(219, 202, 178, 0.34), transparent 48%),
+        linear-gradient(160deg, #f7f3eb 0%, var(--bg) 42%, #ece5d8 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    body.dark-theme {
+      --bg: #111212;
+      --surface: #1b1d1f;
+      --surface-alt: #24272b;
+      --text: #ece6dd;
+      --muted: #a99f91;
+      --line: #3a3d42;
+      --accent: #ece6dd;
+      --accent-soft: #232529;
+      --gold: #b59a77;
+      --gold-soft: rgba(181, 154, 119, 0.14);
+      --shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(78, 66, 52, 0.18), transparent 44%),
+        radial-gradient(circle at 90% 10%, rgba(102, 90, 72, 0.16), transparent 50%),
+        linear-gradient(160deg, #121315 0%, #0f1011 42%, #181a1d 100%);
+      color: #ece6dd;
+    }
+
+    a { color: inherit; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding: 0.95rem 2rem;
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+      box-shadow: 0 10px 28px rgba(19, 16, 12, 0.05);
+    }
+    body.dark-theme .header {
+      background: color-mix(in srgb, #181a1d 88%, transparent);
+      border-bottom-color: rgba(201, 183, 161, 0.14);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      min-width: 0;
+    }
+    .logo-mark {
+      width: 48px;
+      height: 30px;
+      flex-shrink: 0;
+      color: color-mix(in srgb, var(--gold) 55%, var(--text));
+    }
+    .logo-mark .mark-stroke {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.35;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .logo-lockup {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.18rem;
+      margin-left: 0.78rem;
+      min-width: 0;
+    }
+    .logo-word {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      line-height: 1;
+      text-indent: 0.04em;
+    }
+    .logo-tag {
+      font-size: 0.55rem;
+      text-transform: uppercase;
+      font-weight: 650;
+      color: var(--muted);
+      letter-spacing: 0.3em;
+      line-height: 1.1;
+    }
+    .logo:hover .logo-mark,
+    .logo:hover .logo-word {
+      color: color-mix(in srgb, var(--gold) 45%, var(--text));
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.55rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover::after,
+    .nav-links a[aria-current="page"]::after { width: 100%; }
+    .nav-links a[aria-current="page"] { color: var(--gold); }
+
+    .theme-toggle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface-alt);
+      color: var(--text);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .theme-toggle:hover { transform: translateY(-1px); border-color: var(--gold); }
+
+    .page-hero {
+      position: relative;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 3.4rem 1.4rem 2.2rem;
+      overflow: hidden;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 8% auto auto 4%;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--gold-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .page-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 5vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      max-width: 14ch;
+      margin-bottom: 1rem;
+    }
+    .page-hero .lede {
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.8rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 0.85rem 1.35rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      box-shadow: 0 14px 28px rgba(19, 16, 12, 0.16);
+    }
+    body.dark-theme .btn-primary { color: #121315; }
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--line);
+      color: var(--text);
+    }
+    .btn-ghost:hover { border-color: var(--gold); }
+
+    .section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.2rem 1.4rem 2.4rem;
+    }
+
+    .story-panel {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.4rem;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: var(--radius);
+      padding: 1.8rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .story-panel::after {
+      content: '';
+      position: absolute;
+      right: -40px;
+      bottom: -50px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--gold-soft), transparent 68%);
+      pointer-events: none;
+    }
+    .story-panel h2,
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.85rem, 3vw, 2.55rem);
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 0.85rem;
+    }
+    .story-panel p,
+    .section-copy {
+      color: var(--muted);
+      max-width: 62ch;
+    }
+    .story-points {
+      margin-top: 1.35rem;
+      display: grid;
+      gap: 0.7rem;
+    }
+    .story-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .story-point i {
+      color: var(--gold);
+      margin-top: 0.2rem;
+    }
+    .story-aside {
+      display: grid;
+      gap: 0.85rem;
+      align-content: start;
+    }
+    .stat-card {
+      background: var(--surface-alt);
+      border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+      border-radius: 18px;
+      padding: 1.15rem 1.2rem;
+    }
+    .stat-card strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.2rem;
+    }
+    .stat-card span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: 18px;
+      padding: 1.45rem 1.3rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .pillar::before {
+      content: '';
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.55;
+    }
+    .pillar:hover {
+      transform: translateY(-3px);
+      border-color: color-mix(in srgb, var(--gold) 45%, var(--line));
+    }
+    .pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--gold-soft);
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .pillar h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+    }
+    .pillar p { color: var(--muted); font-size: 0.95rem; }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+    .feature {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+      align-items: start;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+      border-radius: 18px;
+      padding: 1.25rem;
+    }
+    .feature-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 1.05rem;
+    }
+    body.dark-theme .feature-icon { color: #121315; }
+    .feature h3 {
+      font-size: 1.02rem;
+      margin-bottom: 0.3rem;
+    }
+    .feature p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+      margin-top: 1.2rem;
+      counter-reset: step;
+    }
+    .process-step {
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: 18px;
+      padding: 1.25rem 1.1rem;
+      position: relative;
+    }
+    .process-step::before {
+      counter-increment: step;
+      content: counter(step, decimal-leading-zero);
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.55rem;
+    }
+    .process-step h3 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+    .process-step p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .quote-band {
+      margin: 0.6rem auto 0;
+      max-width: var(--max);
+      padding: 0 1.4rem 2.6rem;
+    }
+    .quote-inner {
+      border-radius: var(--radius);
+      padding: 2rem 1.8rem;
+      background:
+        linear-gradient(135deg, color-mix(in srgb, var(--accent) 92%, #3a2f24), color-mix(in srgb, var(--accent) 78%, #5a4a38));
+      color: #f5efe6;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 1rem;
+    }
+    body.dark-theme .quote-inner {
+      background: linear-gradient(135deg, #232529, #2d3036);
+      border: 1px solid rgba(201, 183, 161, 0.16);
+    }
+    .quote-inner p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.25;
+      max-width: 28ch;
+    }
+    .quote-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .quote-meta span {
+      font-size: 0.85rem;
+      opacity: 0.82;
+      letter-spacing: 0.04em;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.4rem;
+    }
+
+    footer {
+      margin-top: 1rem;
+      padding: 2.2rem 1.4rem 2.6rem;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--surface-alt) 55%, transparent));
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0.85rem 0 0.4rem;
+    }
+    .footer-links a {
+      text-decoration: none;
+      font-weight: 650;
+      font-size: 0.9rem;
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 960px) {
+      .story-panel,
+      .pillars,
+      .features-grid,
+      .process {
+        grid-template-columns: 1fr 1fr;
+      }
+      .process { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 700px) {
+      .header { padding: 0.8rem 1rem; }
+      .logo-word { font-size: 1.28rem; letter-spacing: 0.18em; }
+      .logo-tag { font-size: 0.48rem; letter-spacing: 0.2em; }
+      .logo-mark { width: 40px; height: 25px; }
+      .nav-links { gap: 1rem; }
+      .story-panel,
+      .pillars,
+      .features-grid,
+      .process {
+        grid-template-columns: 1fr;
+      }
+      .page-hero { padding-top: 2.4rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a class="logo" href="index.html" aria-label="Bottega Atelier Essentials home">
+        <svg class="logo-mark" viewBox="0 0 108 62" aria-hidden="true" focusable="false">
+          <rect class="mark-stroke" x="5" y="7" width="98" height="48" rx="16" ry="16"/>
+          <path class="mark-stroke" d="M40 16 C26 19 20 27 20 31 C20 35 26 43 40 46"/>
+          <path class="mark-stroke" d="M68 16 C82 19 88 27 88 31 C88 35 82 43 68 46"/>
+          <path class="mark-stroke" d="M44 18.5 V43.5"/>
+          <path class="mark-stroke" d="M64 18.5 V43.5"/>
+          <path class="mark-stroke" d="M44 31 H50"/>
+          <path class="mark-stroke" d="M58 31 H64"/>
+          <circle class="mark-stroke" cx="54" cy="31" r="5.6"/>
+        </svg>
+        <span class="logo-lockup">
+          <span class="logo-word">BOTTEGA</span>
+          <span class="logo-tag">Atelier Essentials</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" id="themeToggleBtn" type="button" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="about-title">
+      <p class="eyebrow"><i class="fas fa-gem" aria-hidden="true"></i> About Bottega</p>
+      <h1 id="about-title">Luxury staples built for modern icons.</h1>
+      <p class="lede">
+        Bottega Atelier Essentials is a curated fashion destination for statement clothing,
+        rare sneakers, and refined accessories — chosen for design impact, premium finish,
+        and everyday wearability.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="index.html">Explore the Collection</a>
+        <a class="btn btn-ghost" href="contact.html">Speak with Us</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-title">
+      <div class="story-panel">
+        <div>
+          <h2 id="story-title">Our Atelier</h2>
+          <p>
+            Based in Sandton, Johannesburg, we build wardrobes that feel intentional —
+            globally inspired silhouettes with a South African sense of confidence.
+            Every piece is selected for presence, craftsmanship, and how it lives beyond the first wear.
+          </p>
+          <div class="story-points">
+            <div class="story-point"><i class="fas fa-check-circle" aria-hidden="true"></i> Handpicked collections with a premium quality focus</div>
+            <div class="story-point"><i class="fas fa-check-circle" aria-hidden="true"></i> Direct WhatsApp styling and order support</div>
+            <div class="story-point"><i class="fas fa-check-circle" aria-hidden="true"></i> Smooth quotations, secure checkout, and trusted delivery</div>
+          </div>
+        </div>
+        <aside class="story-aside" aria-label="Brand highlights">
+          <div class="stat-card">
+            <strong>Curated</strong>
+            <span>Clothing, footwear &amp; statement watches</span>
+          </div>
+          <div class="stat-card">
+            <strong>Sandton</strong>
+            <span>Johannesburg, South Africa</span>
+          </div>
+          <div class="stat-card">
+            <strong>Personal</strong>
+            <span>Human support from enquiry to delivery</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pillars-title">
+      <p class="eyebrow">What guides us</p>
+      <h2 class="section-title" id="pillars-title">Vision, promise, and experience.</h2>
+      <p class="section-copy">Three pillars shape every collection drop, client conversation, and package we send.</p>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="pillar-icon" aria-hidden="true"><i class="fas fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>Elevate local fashion culture through globally inspired pieces and timeless street-luxury styling.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+          <h3>Our Promise</h3>
+          <p>Every order receives detail-focused care from selection to packaging, so you receive exactly what you expect.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-icon" aria-hidden="true"><i class="fas fa-star"></i></div>
+          <h3>Our Experience</h3>
+          <p>Clean browsing, rich product galleries, and personal support designed to make premium shopping effortless.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <p class="eyebrow">Why Bottega</p>
+      <h2 class="section-title" id="features-title">Designed for discerning buyers.</h2>
+      <p class="section-copy">The essentials of a modern luxury boutique — without the noise.</p>
+      <div class="features-grid">
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-vest"></i></div>
+          <div>
+            <h3>Statement clothing</h3>
+            <p>Outerwear, layers, and silhouettes selected for impact and everyday wearability.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-shoe-prints"></i></div>
+          <div>
+            <h3>Premium footwear</h3>
+            <p>Rare sneakers and polished shoes that complete a confident look from the ground up.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+          <div>
+            <h3>Signature accessories</h3>
+            <p>Featured timepieces and finishing pieces that elevate a wardrobe with intention.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-headset"></i></div>
+          <div>
+            <h3>Concierge-level support</h3>
+            <p>WhatsApp-first assistance for sizing, availability, styling notes, and order updates.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-file-invoice"></i></div>
+          <div>
+            <h3>Clear quotations</h3>
+            <p>Transparent pricing and quotation flow so you always know what you’re ordering.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true"><i class="fas fa-box-open"></i></div>
+          <div>
+            <h3>Careful fulfilment</h3>
+            <p>Detail-focused packing and delivery coordination across South Africa.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-title">
+      <p class="eyebrow">How it works</p>
+      <h2 class="section-title" id="process-title">From discovery to your door.</h2>
+      <div class="process">
+        <article class="process-step">
+          <h3>Browse</h3>
+          <p>Explore curated drops across clothing, shoes, and featured pieces.</p>
+        </article>
+        <article class="process-step">
+          <h3>Select</h3>
+          <p>Choose sizes, save favourites, and build a cart that fits your style.</p>
+        </article>
+        <article class="process-step">
+          <h3>Consult</h3>
+          <p>Message us on WhatsApp or email for confirmation, styling, or availability.</p>
+        </article>
+        <article class="process-step">
+          <h3>Receive</h3>
+          <p>We prepare your order with care and keep you updated through delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Client voice">
+      <div class="quote-inner">
+        <p>“The product photos are accurate and the material feels premium. Customer support on WhatsApp was super helpful.”</p>
+        <div class="quote-meta">
+          <span>Kagiso T. — Pretoria</span>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="index.html">Shop Now</a>
+            <a class="btn btn-ghost" href="contact.html" style="border-color: rgba(255,255,255,0.28); color: #f5efe6;">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BOTTEGA ATELIER — Crafted style for everyday icons.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      <a href="track-order.html">Track Order</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const THEME_KEY = 'bottega_theme';
+      const body = document.body;
+      const btn = document.getElementById('themeToggleBtn');
+      const icon = btn ? btn.querySelector('i') : null;
+
+      function applyTheme(theme) {
+        const dark = theme === 'dark';
+        body.classList.toggle('dark-theme', dark);
+        if (icon) icon.className = dark ? 'fas fa-sun' : 'fas fa-moon';
+        if (btn) btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+
+      const saved = localStorage.getItem(THEME_KEY);
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const next = body.classList.contains('dark-theme') ? 'light' : 'dark';
+          localStorage.setItem(THEME_KEY, next);
+          applyTheme(next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

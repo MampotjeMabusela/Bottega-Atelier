@@ -1,7 +1,9 @@
-const CACHE_NAME = 'bottega-cache-v4-atelier';
+const CACHE_NAME = 'bottega-cache-v4-pages';
 const ASSETS = [
   './',
   './index.html',
+  './about.html',
+  './contact.html',
   './track-order.html',
   './manifest.webmanifest',
   './assets/bottega-logo-new.png'

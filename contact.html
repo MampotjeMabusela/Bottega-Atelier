@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contact Bottega Atelier Essentials — WhatsApp, email, and social channels for styling help, orders, and consultations.">
+  <meta name="theme-color" content="#121315">
+  <meta property="og:title" content="Contact Us | Bottega Atelier Essentials">
+  <meta property="og:description" content="Reach Bottega via WhatsApp, email, Instagram, X, and TikTok.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/bottega-logo-new.png">
+  <title>Contact Us | Bottega Atelier Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="apple-touch-icon" href="assets/bottega-logo-new.png">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #f6f2ea;
+      --surface: #fffdf8;
+      --surface-alt: #f2ece2;
+      --text: #171411;
+      --muted: #6f6659;
+      --line: #d6ccbc;
+      --accent: #131110;
+      --accent-soft: #ece6dc;
+      --gold: #9e825b;
+      --gold-soft: rgba(158, 130, 91, 0.16);
+      --shadow: 0 22px 50px rgba(19, 16, 12, 0.08);
+      --radius: 22px;
+      --max: 1120px;
+      --ok: #0f6e42;
+      --ok-bg: #edf8f1;
+      --ok-line: #b8dec7;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(255, 255, 255, 0.72), transparent 42%),
+        radial-gradient(circle at 88% 8%, rgba(219, 202, 178, 0.34), transparent 48%),
+        linear-gradient(160deg, #f7f3eb 0%, var(--bg) 42%, #ece5d8 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    body.dark-theme {
+      --bg: #111212;
+      --surface: #1b1d1f;
+      --surface-alt: #24272b;
+      --text: #ece6dd;
+      --muted: #a99f91;
+      --line: #3a3d42;
+      --accent: #ece6dd;
+      --accent-soft: #232529;
+      --gold: #b59a77;
+      --gold-soft: rgba(181, 154, 119, 0.14);
+      --shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+      --ok: #6ee7b7;
+      --ok-bg: rgba(15, 110, 66, 0.22);
+      --ok-line: rgba(110, 231, 183, 0.28);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(78, 66, 52, 0.18), transparent 44%),
+        radial-gradient(circle at 90% 10%, rgba(102, 90, 72, 0.16), transparent 50%),
+        linear-gradient(160deg, #121315 0%, #0f1011 42%, #181a1d 100%);
+      color: #ece6dd;
+    }
+
+    a { color: inherit; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding: 0.95rem 2rem;
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+      box-shadow: 0 10px 28px rgba(19, 16, 12, 0.05);
+    }
+    body.dark-theme .header {
+      background: color-mix(in srgb, #181a1d 88%, transparent);
+      border-bottom-color: rgba(201, 183, 161, 0.14);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      min-width: 0;
+    }
+    .logo-mark {
+      width: 48px;
+      height: 30px;
+      flex-shrink: 0;
+      color: color-mix(in srgb, var(--gold) 55%, var(--text));
+    }
+    .logo-mark .mark-stroke {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.35;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .logo-lockup {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.18rem;
+      margin-left: 0.78rem;
+      min-width: 0;
+    }
+    .logo-word {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      line-height: 1;
+      text-indent: 0.04em;
+    }
+    .logo-tag {
+      font-size: 0.55rem;
+      text-transform: uppercase;
+      font-weight: 650;
+      color: var(--muted);
+      letter-spacing: 0.3em;
+      line-height: 1.1;
+    }
+    .logo:hover .logo-mark,
+    .logo:hover .logo-word {
+      color: color-mix(in srgb, var(--gold) 45%, var(--text));
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.55rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover::after,
+    .nav-links a[aria-current="page"]::after { width: 100%; }
+    .nav-links a[aria-current="page"] { color: var(--gold); }
+
+    .theme-toggle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface-alt);
+      color: var(--text);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .theme-toggle:hover { transform: translateY(-1px); border-color: var(--gold); }
+
+    .page-hero {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 3.2rem 1.4rem 1.6rem;
+      position: relative;
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 10% auto auto 6%;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--gold-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .page-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.4rem, 5vw, 3.9rem);
+      font-weight: 600;
+      line-height: 1.05;
+      margin-bottom: 0.9rem;
+    }
+    .page-hero .lede {
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1rem 1.4rem 2.2rem;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .channel-stack {
+      display: grid;
+      gap: 0.9rem;
+    }
+    .channel {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 0.95rem;
+      align-items: center;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: 18px;
+      padding: 1.1rem 1.15rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .channel:hover {
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, var(--gold) 42%, var(--line));
+    }
+    .channel-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+    .channel-icon.whatsapp { background: #25D366; }
+    .channel-icon.email { background: linear-gradient(145deg, #9e825b, #6f5638); }
+    .channel-icon.location { background: linear-gradient(145deg, #2b241e, #5a4a38); }
+    .channel h2 {
+      font-size: 1rem;
+      margin-bottom: 0.15rem;
+    }
+    .channel p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .channel .chev {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .hours-card {
+      background: color-mix(in srgb, var(--surface-alt) 90%, transparent);
+      border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+      border-radius: 18px;
+      padding: 1.2rem 1.25rem;
+    }
+    .hours-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin-bottom: 0.7rem;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+      font-size: 0.92rem;
+    }
+    .hours-row:last-child { border-bottom: 0; }
+    .hours-row span:last-child { color: var(--muted); font-weight: 600; }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: var(--radius);
+      padding: 1.55rem 1.45rem 1.65rem;
+      box-shadow: var(--shadow);
+    }
+    .form-card h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .form-card .form-intro {
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+    .field {
+      display: grid;
+      gap: 0.4rem;
+    }
+    .field.full { grid-column: 1 / -1; }
+    label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: color-mix(in srgb, var(--surface-alt) 70%, transparent);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 0.85rem 0.95rem;
+      font: inherit;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px var(--gold-soft);
+    }
+    textarea { min-height: 140px; resize: vertical; }
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.1rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 0.85rem 1.3rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      box-shadow: 0 14px 28px rgba(19, 16, 12, 0.16);
+    }
+    body.dark-theme .btn-primary { color: #121315; }
+    .btn-whatsapp {
+      background: var(--ok-bg);
+      color: var(--ok);
+      border-color: var(--ok-line);
+    }
+    .form-note {
+      margin-top: 0.85rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .form-status {
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+      font-weight: 650;
+      min-height: 1.2em;
+    }
+    .form-status.ok { color: var(--ok); }
+    .form-status.err { color: #b42318; }
+
+    .social-section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0.4rem 1.4rem 2.8rem;
+    }
+    .social-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+    }
+    .social-section > p {
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+      max-width: 56ch;
+    }
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .social-card {
+      position: relative;
+      display: grid;
+      gap: 1rem;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      border-radius: 20px;
+      padding: 1.45rem 1.3rem 1.35rem;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+      min-height: 210px;
+    }
+    .social-card:hover {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--gold) 40%, var(--line));
+    }
+    .social-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+    .social-card.instagram::before {
+      background: linear-gradient(135deg, #f58529, #dd2a7b 45%, #8134af 75%, #515bd4);
+    }
+    .social-card.x::before {
+      background: linear-gradient(135deg, #111, #444);
+    }
+    .social-card.tiktok::before {
+      background: linear-gradient(135deg, #25f4ee, #000 48%, #fe2c55);
+    }
+    .brand-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+    }
+    .brand-badge.instagram {
+      background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+    }
+    .brand-badge.x {
+      background: #0f0f0f;
+    }
+    .brand-badge.tiktok {
+      background: #010101;
+      position: relative;
+    }
+    .brand-badge.tiktok i {
+      position: relative;
+      z-index: 1;
+    }
+    .brand-badge.tiktok::after {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border-radius: 10px;
+      background:
+        linear-gradient(120deg, transparent 40%, rgba(37, 244, 238, 0.55)),
+        linear-gradient(300deg, transparent 40%, rgba(254, 44, 85, 0.55));
+      pointer-events: none;
+    }
+    .social-card h3 {
+      font-size: 1.08rem;
+      position: relative;
+      z-index: 1;
+    }
+    .social-handle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1;
+    }
+    .social-card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      position: relative;
+      z-index: 1;
+    }
+    .social-cta {
+      margin-top: auto;
+      font-size: 0.82rem;
+      font-weight: 750;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .map-band {
+      max-width: var(--max);
+      margin: 0 auto 2.4rem;
+      padding: 0 1.4rem;
+    }
+    .map-card {
+      border-radius: var(--radius);
+      border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      background:
+        linear-gradient(160deg, color-mix(in srgb, var(--surface) 88%, transparent), color-mix(in srgb, var(--surface-alt) 90%, transparent)),
+        radial-gradient(circle at 80% 20%, var(--gold-soft), transparent 45%);
+      padding: 1.8rem 1.5rem;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1.2rem;
+      align-items: center;
+    }
+    .map-card h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+    }
+    .map-card p { color: var(--muted); }
+    .map-meta {
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.95rem;
+      font-weight: 650;
+    }
+    .map-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .map-meta i { color: var(--gold); width: 1.1rem; text-align: center; }
+
+    footer {
+      margin-top: 1rem;
+      padding: 2.2rem 1.4rem 2.6rem;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--surface-alt) 55%, transparent));
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0.85rem 0 0.4rem;
+    }
+    .footer-links a {
+      text-decoration: none;
+      font-weight: 650;
+      font-size: 0.9rem;
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 960px) {
+      .contact-layout,
+      .map-card,
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 700px) {
+      .header { padding: 0.8rem 1rem; }
+      .logo-word { font-size: 1.28rem; letter-spacing: 0.18em; }
+      .logo-tag { font-size: 0.48rem; letter-spacing: 0.2em; }
+      .logo-mark { width: 40px; height: 25px; }
+      .nav-links { gap: 1rem; }
+      .form-grid { grid-template-columns: 1fr; }
+      .channel { grid-template-columns: auto 1fr; }
+      .channel .chev { display: none; }
+      .page-hero { padding-top: 2.4rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="nav-container">
+      <a class="logo" href="index.html" aria-label="Bottega Atelier Essentials home">
+        <svg class="logo-mark" viewBox="0 0 108 62" aria-hidden="true" focusable="false">
+          <rect class="mark-stroke" x="5" y="7" width="98" height="48" rx="16" ry="16"/>
+          <path class="mark-stroke" d="M40 16 C26 19 20 27 20 31 C20 35 26 43 40 46"/>
+          <path class="mark-stroke" d="M68 16 C82 19 88 27 88 31 C88 35 82 43 68 46"/>
+          <path class="mark-stroke" d="M44 18.5 V43.5"/>
+          <path class="mark-stroke" d="M64 18.5 V43.5"/>
+          <path class="mark-stroke" d="M44 31 H50"/>
+          <path class="mark-stroke" d="M58 31 H64"/>
+          <circle class="mark-stroke" cx="54" cy="31" r="5.6"/>
+        </svg>
+        <span class="logo-lockup">
+          <span class="logo-word">BOTTEGA</span>
+          <span class="logo-tag">Atelier Essentials</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <button class="theme-toggle" id="themeToggleBtn" type="button" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="contact-title">
+      <p class="eyebrow"><i class="fas fa-comments" aria-hidden="true"></i> Contact Us</p>
+      <h1 id="contact-title">Let’s style your next look.</h1>
+      <p class="lede">
+        Reach Bottega Atelier Essentials for sizing advice, availability, quotations, and order support.
+        We respond personally — usually within a few hours during business time.
+      </p>
+    </section>
+
+    <section class="section" aria-label="Contact channels and message form">
+      <div class="contact-layout">
+        <div class="channel-stack">
+          <a
+            class="channel"
+            href="https://wa.me/27660647425?text=Hi%20Bottega%2C%20I%20would%20like%20help%20with%20my%20order."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="channel-icon whatsapp" aria-hidden="true"><i class="fab fa-whatsapp"></i></span>
+            <span>
+              <h2>WhatsApp</h2>
+              <p>066 064 7425 — fastest for orders &amp; styling</p>
+            </span>
+            <span class="chev" aria-hidden="true"><i class="fas fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <a
+            class="channel"
+            href="mailto:atelierbottega0@gmail.com?subject=Consultation%20Request%20-%20Bottega%20Atelier"
+          >
+            <span class="channel-icon email" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+            <span>
+              <h2>Email</h2>
+              <p>atelierbottega0@gmail.com</p>
+            </span>
+            <span class="chev" aria-hidden="true"><i class="fas fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <div class="channel" role="group" aria-label="Studio location">
+            <span class="channel-icon location" aria-hidden="true"><i class="fas fa-location-dot"></i></span>
+            <span>
+              <h2>Studio</h2>
+              <p>Sandton, Johannesburg, South Africa</p>
+            </span>
+          </div>
+
+          <div class="hours-card">
+            <h3>Support hours</h3>
+            <div class="hours-row"><span>Monday – Friday</span><span>09:00 – 18:00 SAST</span></div>
+            <div class="hours-row"><span>Saturday</span><span>10:00 – 15:00 SAST</span></div>
+            <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Send a message</h2>
+          <p class="form-intro">Tell us what you need. We’ll open your email client with a ready-to-send note — or jump straight to WhatsApp.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="fullName">Full name</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" required placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="06X XXX XXXX">
+              </div>
+              <div class="field full">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com">
+              </div>
+              <div class="field full">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option value="Product enquiry">Product enquiry</option>
+                  <option value="Sizing & fit">Sizing &amp; fit</option>
+                  <option value="Order support">Order support</option>
+                  <option value="Styling consultation">Styling consultation</option>
+                  <option value="Partnership">Partnership</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Share product names, sizes, or questions…"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i> Send via Email
+              </button>
+              <button class="btn btn-whatsapp" type="button" id="whatsappSendBtn">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i> Send via WhatsApp
+              </button>
+            </div>
+            <p class="form-note">Your details stay with Bottega for support only. See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-section" aria-labelledby="social-title">
+      <p class="eyebrow">Social</p>
+      <h2 id="social-title">Follow Bottega Atelier</h2>
+      <p>New arrivals, styling cues, and behind-the-scenes drops — find us on the platforms below.</p>
+      <div class="social-grid">
+        <a
+          class="social-card instagram"
+          href="https://www.instagram.com/atelier_bottega_store/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Atelier Bottega Store on Instagram"
+        >
+          <span class="brand-badge instagram" aria-hidden="true"><i class="fab fa-instagram"></i></span>
+          <div>
+            <h3>Instagram</h3>
+            <div class="social-handle">@atelier_bottega_store</div>
+          </div>
+          <p>Collection previews, lookbooks, and client styling moments.</p>
+          <span class="social-cta">Open Instagram <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+
+        <a
+          class="social-card x"
+          href="https://x.com/AtelierBotega"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Atelier Botega on X"
+        >
+          <span class="brand-badge x" aria-hidden="true"><i class="fa-brands fa-x-twitter"></i></span>
+          <div>
+            <h3>X</h3>
+            <div class="social-handle">@AtelierBotega</div>
+          </div>
+          <p>Quick updates, drops, and conversation with the atelier.</p>
+          <span class="social-cta">Open X <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+
+        <a
+          class="social-card tiktok"
+          href="https://www.tiktok.com/@blaze094?_r=1&_t=ZS-94vDlQXVM2e"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Bottega on TikTok"
+        >
+          <span class="brand-badge tiktok" aria-hidden="true"><i class="fab fa-tiktok"></i></span>
+          <div>
+            <h3>TikTok</h3>
+            <div class="social-handle">@blaze094</div>
+          </div>
+          <p>Short-form fashion energy, fits, and product features.</p>
+          <span class="social-cta">Open TikTok <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="map-band" aria-label="Location">
+      <div class="map-card">
+        <div>
+          <h2>Visit our world from Sandton</h2>
+          <p>
+            Bottega Atelier Essentials operates from Sandton, Johannesburg.
+            Online orders ship across South Africa, with personal support on every step.
+          </p>
+        </div>
+        <div class="map-meta">
+          <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Sandton, Johannesburg, ZA</span>
+          <span><i class="fas fa-phone" aria-hidden="true"></i> 066 064 7425</span>
+          <span><i class="fas fa-envelope" aria-hidden="true"></i> atelierbottega0@gmail.com</span>
+          <a class="btn btn-primary" href="https://wa.me/27660647425?text=Hi%20Bottega%2C%20I%20would%20like%20a%20consultation." target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> Start a consultation
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 BOTTEGA ATELIER — Crafted style for everyday icons.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      <a href="track-order.html">Track Order</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const THEME_KEY = 'bottega_theme';
+      const body = document.body;
+      const btn = document.getElementById('themeToggleBtn');
+      const icon = btn ? btn.querySelector('i') : null;
+
+      function applyTheme(theme) {
+        const dark = theme === 'dark';
+        body.classList.toggle('dark-theme', dark);
+        if (icon) icon.className = dark ? 'fas fa-sun' : 'fas fa-moon';
+        if (btn) btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+
+      const saved = localStorage.getItem(THEME_KEY);
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const next = body.classList.contains('dark-theme') ? 'light' : 'dark';
+          localStorage.setItem(THEME_KEY, next);
+          applyTheme(next);
+        });
+      }
+
+      const form = document.getElementById('contactForm');
+      const statusEl = document.getElementById('formStatus');
+      const whatsappBtn = document.getElementById('whatsappSendBtn');
+
+      function readFields() {
+        return {
+          fullName: (document.getElementById('fullName').value || '').trim(),
+          phone: (document.getElementById('phone').value || '').trim(),
+          email: (document.getElementById('email').value || '').trim(),
+          topic: document.getElementById('topic').value,
+          message: (document.getElementById('message').value || '').trim()
+        };
+      }
+
+      function validate(data, requireEmail) {
+        if (!data.fullName) return 'Please enter your full name.';
+        if (requireEmail && !data.email) return 'Please enter your email address.';
+        if (requireEmail && data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+          return 'Please enter a valid email address.';
+        }
+        if (!data.message) return 'Please write a short message.';
+        return '';
+      }
+
+      function buildBody(data) {
+        return [
+          'Hi Bottega,',
+          '',
+          data.message,
+          '',
+          '——',
+          'Full Name: ' + data.fullName,
+          'Phone: ' + (data.phone || 'Not provided'),
+          'Email: ' + (data.email || 'Not provided'),
+          'Topic: ' + data.topic
+        ].join('\n');
+      }
+
+      if (form) {
+        form.addEventListener('submit', (event) => {
+          event.preventDefault();
+          const data = readFields();
+          const error = validate(data, true);
+          if (error) {
+            statusEl.textContent = error;
+            statusEl.className = 'form-status err';
+            return;
+          }
+          const subject = encodeURIComponent(data.topic + ' — Bottega Atelier');
+          const body = encodeURIComponent(buildBody(data));
+          statusEl.textContent = 'Opening your email app…';
+          statusEl.className = 'form-status ok';
+          window.location.href = 'mailto:atelierbottega0@gmail.com?subject=' + subject + '&body=' + body;
+        });
+      }
+
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', () => {
+          const data = readFields();
+          const error = validate(data, false);
+          if (error) {
+            statusEl.textContent = error;
+            statusEl.className = 'form-status err';
+            return;
+          }
+          const text = encodeURIComponent(buildBody(data));
+          statusEl.textContent = 'Opening WhatsApp…';
+          statusEl.className = 'form-status ok';
+          window.open('https://wa.me/27660647425?text=' + text, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
